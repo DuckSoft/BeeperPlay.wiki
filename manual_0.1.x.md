@@ -7,16 +7,27 @@ BeeperPlay is a _toy_ program that enables you to _play simple **music** from yo
 
 ## Usage
 * Run the program, and the console user interface will appear:
-```
-input music string.
-kbd: zsxdcvgbhnjmq2w3er5t6y7ui9o0p[=]
+  - version 0.1.2
+    ```
+    input music string.
+     kbd: zsxdcvgbhnjmq2w3er5t6y7ui9o0p[=]
+     use Space for a pause.
+    # 
+    ```
+  - version 0.1.0 ~ 0.1.1
+    ```
+    input music string.
+    kbd: zsxdcvgbhnjmq2w3er5t6y7ui9o0p[=]
+   
+    # 
+    ```
 
-#
-```
 
 * Type in _music string_ by choosing characters from _kbd sequence_ to create music sequence.
    - **WARNING** (0.1.0): Since the **input buffer** features only a **limited size** of 256 bytes, _music string_ longer than 255 bytes can trigger **memory access violation** problem. (Issue #1) (**Fixed in 0.1.1**)
    - **NOTE** (0.1.1): Input buffer has been enlarged to 32767 bytes. Extra bytes will be automatically trimmed.
+   - Since 0.1.2: You can use **space character** ` ` to **create a pause**. 
+
 * Press `Enter` key and enjoy your music!
 
 ## Keyboard Mapping
@@ -34,3 +45,8 @@ kbd: zsxdcvgbhnjmq2w3er5t6y7ui9o0p[=]
 ## Update Notes
 * 0.1.0
   - porting into GitHub
+* 0.1.1
+  - bug fix #1: enlarging input buffer to 32767 bytes and equipped boundary check.
+  - bug fix #3: adjusting note duration to 180ms.
+* 0.1.2
+  - new feature #4: use space character for a pause
