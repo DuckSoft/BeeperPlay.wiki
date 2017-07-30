@@ -15,8 +15,8 @@ kbd: zsxdcvgbhnjmq2w3er5t6y7ui9o0p[=]
 ```
 
 * Type in _music string_ by choosing characters from _kbd sequence_ to create music sequence.
-   - **WARNING**: Since the **input buffer** features only a **limited size** of 256 bytes, _music string_ longer than 255 bytes can trigger **memory access violation** problem. Will be fixed in v1. (Issue #1)
-
+   - **WARNING** (0.1.0): Since the **input buffer** features only a **limited size** of 256 bytes, _music string_ longer than 255 bytes can trigger **memory access violation** problem. (Issue #1) (**Fixed in 0.1.1**)
+   - **NOTE** (0.1.1): Input buffer has been enlarged to 32767 bytes. Extra bytes will be automatically trimmed.
 * Press `Enter` key and enjoy your music!
 
 ## Keyboard Mapping
