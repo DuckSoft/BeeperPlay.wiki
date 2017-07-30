@@ -20,6 +20,8 @@ kbd: zsxdcvgbhnjmq2w3er5t6y7ui9o0p[=]
 * Press `Enter` key and enjoy your music!
 
 ## Keyboard Mapping
+
+### Mapping since 0.1.0
 ```
 |===============|===============|===========|
 |  s d   g h j  |  2 3   5 6 7  |  9 0   =  |
