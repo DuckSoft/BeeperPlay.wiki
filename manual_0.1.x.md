@@ -7,6 +7,12 @@ BeeperPlay is a _toy_ program that enables you to _play simple **music** from yo
 
 ## Usage
 * Run the program, and the console user interface will appear:
+  - version 0.1.3
+    ```
+    This is BeeperPlay.
+     ->
+
+    ```
   - version 0.1.2
     ```
     input music string.
@@ -27,8 +33,9 @@ BeeperPlay is a _toy_ program that enables you to _play simple **music** from yo
    - **WARNING** (0.1.0): Since the **input buffer** features only a **limited size** of 256 bytes, _music string_ longer than 255 bytes can trigger **memory access violation** problem. (Issue #1) (**Fixed in 0.1.1**)
    - **NOTE** (0.1.1): Input buffer has been enlarged to 32767 bytes. Extra bytes will be automatically trimmed.
    - Since 0.1.2: You can use **space character** ` ` to **create a pause**. 
-
+   - Since 0.1.3: You can use `-` to create a note **sustain**.
 * Press `Enter` key and enjoy your music!
+   - **NOTE** since 0.1.3: _Multi-line_ music string is now supported. To end your input, use linebreak and `Control+Z` and `Enter`. (This feature is useful when playing music from one existing file. )
 
 ## Keyboard Mapping
 
